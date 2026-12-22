@@ -1,0 +1,5 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Desktop packaging only (not needed to run tests or the server)
+-r requirements.txt
+pyinstaller==6.11.1
+pywebview==5.3.2
